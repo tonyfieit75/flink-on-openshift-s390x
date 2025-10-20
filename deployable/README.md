@@ -1,19 +1,15 @@
----
 
-### ✅ `README.md` for `flink-on-openshift-s390x`
 
-```markdown
 # 🚀 Flink on OpenShift (s390x)
 
 This project provides a production-ready deployment of **Apache Flink on OpenShift (s390x architecture)** using the **Flink Kubernetes Operator**, persistent storage, and REST dashboard exposure.
 
 It deploys:
-- ✅ 1 **JobManager** pod
-- ✅ 3 **TaskManager** pods
-- ✅ Flink Dashboard via OpenShift Route
+- ✅ 1 **JobManager** pod  
+- ✅ 3 **TaskManager** pods  
+- ✅ Flink Dashboard via OpenShift Route  
 - ✅ Full RBAC, PVCs, and Helm chart-based operator deployment
 
----
 
 ## 📁 Repository Structure
 
